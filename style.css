@@ -116,9 +116,9 @@ footer h2{font-size:clamp(3.4rem,11vw,10rem)}
   .bar nav{order:3;width:100%;margin:0;justify-content:space-between;gap:.75rem;font-size:1rem;white-space:nowrap}
   html[lang=en] .bar nav{font-size:.9rem}
   .hero{min-height:0}
-  .hero-img{height:640px;object-position:32% 60%}
-  .hero::before{height:641px;background:linear-gradient(180deg,rgba(20,66,125,.7) 0,rgba(28,79,140,.4) 42%,rgba(28,79,140,0) 62%),linear-gradient(0deg,#fff 0,rgba(255,255,255,0) 26%)}
-  h1{font-size:min(14.5vw,6.5rem);min-height:420px}
+  .hero-img{height:770px;object-position:33% 60%}
+  .hero::before{height:771px;background:linear-gradient(180deg,rgba(20,66,125,.7) 0,rgba(28,79,140,.4) 42%,rgba(28,79,140,0) 58%),linear-gradient(0deg,#fff 0,rgba(255,255,255,.85) 16%,rgba(255,255,255,0) 34%)}
+  h1{font-size:min(14.5vw,6.5rem);min-height:430px}
   .build{margin-top:0;padding-top:0;grid-template-columns:1fr}
   .sentence{font-size:1.4rem;line-height:1.8}
   .send{min-width:0}
