@@ -3,184 +3,231 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WE.RIDING | שיעורי סנובורד וסקי בעברית במאיירהופן</title>
-<meta name="description" content="הדרכה פרטית בעברית לכל הרמות, ממתחילים ועד אוף־פיסט. מאיירהופן, אוסטריה.">
+<title>WE.RIDING | שיעורי סקי וסנובורד בעברית באוסטריה</title>
+<meta name="description" content="שיעורי סקי וסנובורד פרטיים בעברית במאיירהופן, אוסטריה. ממתחילים ועד אוף־פיסט.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="WE.RIDING: הצעה לאתר חדש">
-<meta property="og:description" content="שיעורי סנובורד וסקי בעברית במאיירהופן">
-<meta property="og:image" content="https://static.wixstatic.com/media/705bac_2e2e8b468ad3437ea7c86b2071e2d3f8~mv2_d_6016_4016_s_4_2.jpg/v1/fill/w_1200,h_630,al_c,q_80/og.jpg">
-<meta name="theme-color" content="#1c4f8c">
+<meta property="og:description" content="שיעורי סקי וסנובורד בעברית במאיירהופן, אוסטריה">
+<meta property="og:image" content="https://static.wixstatic.com/media/705bac_19ec8bd97d3345e7b996c1e7acedf5b4~mv2_d_5354_3574_s_4_2.jpg/v1/fill/w_1200,h_630,al_c,q_80/og.jpg">
+<meta name="theme-color" content="#d4212b">
 <link rel="icon" href="https://static.wixstatic.com/media/705bac_2b6e5633ec724688b27c10433d04acac~mv2.png/v1/fit/w_96,h_96,q_90/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wdth,wght@62.5..100,400..900&family=Noto+Sans:wdth,wght@62.5..100,400..900&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Rubik:wght@400..900&display=swap">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#lessons" data-en="Skip to content">דילוג לתוכן</a>
 
-<section class="hero" id="top">
-  <img class="hero-img" src="https://static.wixstatic.com/media/705bac_2e2e8b468ad3437ea7c86b2071e2d3f8~mv2_d_6016_4016_s_4_2.jpg/v1/fill/w_2400,h_1602,al_c,q_85,enc_avif,quality_auto/hero.jpg" alt="גולש סנובורד יורד ברכס מושלג מתחת לשמיים כחולים" data-en-alt="A snowboarder riding down a snowy ridge under a blue sky" fetchpriority="high">
-  <header class="bar">
-    <a class="logo" href="#top"><img src="https://static.wixstatic.com/media/705bac_2b6e5633ec724688b27c10433d04acac~mv2.png/v1/fit/w_240,h_240,q_90/logo.png" alt="WE.RIDING"></a>
-    <nav aria-label="ראשי" data-en-label="Main">
+<div class="topbar">
+  <div class="wrap">
+    <span class="place"><i class="flag" aria-hidden="true"></i><span data-en="Mayrhofen, Tyrol, Austria">מאיירהופן, טירול, אוסטריה</span></span>
+    <span class="social">
+      <a href="https://www.instagram.com/we.riding/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/instagram.svg" alt=""></a>
+      <a href="https://www.facebook.com/we.riding.school/" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/facebook.svg" alt=""></a>
+      <a href="https://www.youtube.com/channel/UColgIdfS6_lkiZMw5pvagYg" target="_blank" rel="noopener" aria-label="YouTube"><img src="img/youtube.svg" alt=""></a>
+      <a href="mailto:weridingschool@gmail.com" aria-label="weridingschool@gmail.com"><img src="img/gmail.svg" alt=""></a>
+    </span>
+    <button type="button" id="lang" lang="en">English</button>
+  </div>
+</div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="https://static.wixstatic.com/media/705bac_2b6e5633ec724688b27c10433d04acac~mv2.png/v1/fit/w_320,h_320,q_90/logo.png" alt="WE.RIDING"></a>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="תפריט" data-en-label="Menu"><i></i><i></i><i></i></button>
+    <nav id="nav" aria-label="ראשי" data-en-label="Main">
       <a href="#lessons" data-en="Lessons">שיעורים</a>
       <a href="#prices" data-en="Prices">מחירים</a>
+      <a href="#austria" data-en="Austria">אוסטריה</a>
       <a href="#mountain" data-en="The mountain">ההר</a>
-      <a href="#about" data-en="About">מי אנחנו</a>
-      <a href="#faq" data-en="Questions">שאלות</a>
+      <a href="#about" data-en="About us">מי אנחנו</a>
+      <a href="#faq" data-en="FAQ">שאלות</a>
     </nav>
-    <button class="lang" type="button" id="lang" lang="en">English</button>
-  </header>
-  <h1><span data-en="Snowboard &amp; ski lessons">שיעורי סנובורד וסקי</span> <span data-en="in Mayrhofen, in Hebrew">במאיירהופן, בעברית</span></h1>
-  <form class="build" id="build">
-    <p class="sentence">
-      <span data-en="We want a">מחפשים שיעור</span>
-      <select name="sport" aria-label="סקי או סנובורד" data-en-label="Ski or snowboard">
-        <option data-en="snowboard">סנובורד</option>
-        <option data-en="ski">סקי</option>
-        <option data-en="snowboard and ski">סנובורד וסקי</option>
-      </select>
-      <span data-en="lesson,">של</span>
-      <select name="plan" aria-label="משך השיעור" data-en-label="Lesson length">
-        <option value="two" data-en="two hours">שעתיים</option>
-        <option value="three" data-en="three hours">שלוש שעות</option>
-        <option value="noon" data-en="two afternoon hours">שעתיים בצהריים</option>
-      </select>
-      <select name="people" aria-label="מספר משתתפים" data-en-label="Number of people">
-        <option value="1" data-en="for one">לאדם אחד</option>
-        <option value="2" data-en="for two" selected>לשניים</option>
-        <option value="3" data-en="for three">לשלושה</option>
-        <option value="4" data-en="for four">לארבעה</option>
-        <option value="5" data-en="for five">לחמישה</option>
-        <option value="6" data-en="for six">לשישה</option>
-      </select><span data-en=", on">, למשך</span>
-      <select name="days" aria-label="מספר ימים" data-en-label="Number of days">
-        <option value="1" data-en="one day">יום אחד</option>
-        <option value="2" data-en="two days">יומיים</option>
-        <option value="3" data-en="three days">שלושה ימים</option>
-        <option value="4" data-en="four days">ארבעה ימים</option>
-        <option value="5" data-en="five days">חמישה ימים</option>
-        <option value="6" data-en="six days">שישה ימים</option>
-      </select><span>.</span>
-      <span data-en="Our level:">הרמה שלנו:</span>
-      <select name="level" aria-label="רמת גלישה" data-en-label="Riding level">
-        <option data-en="first time on snow">פעם ראשונה על השלג</option>
-        <option data-en="beginner">מתחילים</option>
-        <option data-en="advanced">מתקדמים</option>
-        <option data-en="freestyle and park">פריסטייל ופארק</option>
-        <option data-en="off-piste">אוף־פיסט</option>
-      </select><span>.</span>
-      <span data-en="Arriving">מגיעים</span>
-      <select name="when" aria-label="מתי מגיעים" data-en-label="Arrival month">
-        <option data-en="some time this winter">מתישהו החורף</option>
-        <option data-en="in December">בדצמבר</option>
-        <option data-en="in January">בינואר</option>
-        <option data-en="in February">בפברואר</option>
-        <option data-en="in March">במרץ</option>
-        <option data-en="in April">באפריל</option>
-      </select><span>.</span>
-    </p>
-    <div class="send">
-      <p class="total"><output id="total">€228</output> <span data-en="Price estimate, subject to instructor availability">הערכת מחיר, בכפוף לזמינות מדריך</span></p>
-      <button class="btn" type="submit" data-en="Send on WhatsApp">שליחה בוואטסאפ</button>
+    <a class="btn wa" data-he-msg="היי, הגעתי מהאתר של WE.RIDING ואשמח לתאם שיעור" data-en-msg="Hi, I came from the WE.RIDING website and would like to book a lesson"><img src="img/whatsapp.svg" alt="WhatsApp"><span data-en="Book a lesson">לתיאום שיעור</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <i class="edge e1" aria-hidden="true"></i><i class="edge e2" aria-hidden="true"></i><i class="edge e3" aria-hidden="true"></i>
+  <img class="edge photo" src="https://static.wixstatic.com/media/705bac_19ec8bd97d3345e7b996c1e7acedf5b4~mv2_d_5354_3574_s_4_2.jpg/v1/fill/w_2200,h_1469,al_c,q_85,enc_avif,quality_auto/hero.jpg" alt="גולשים יורדים במסלול במאיירהופן עם האלפים ברקע" data-en-alt="Riders on a run in Mayrhofen with the Alps behind them" fetchpriority="high">
+  <div class="wrap">
+    <div class="pitch">
+      <p class="servus" lang="de">Servus!</p>
+      <h1><span data-en="Learn to ride in Austria.">לומדים לגלוש באוסטריה.</span> <span class="blaze" data-en="In Hebrew.">בעברית.</span></h1>
+      <p class="lead" data-en="Private ski and snowboard lessons in Mayrhofen, for every level, from first day on the snow to off-piste.">שיעורי סקי וסנובורד פרטיים במאיירהופן, לכל הרמות, מהיום הראשון על השלג ועד אוף־פיסט.</p>
+      <div class="cta">
+        <a class="btn wa big" data-he-msg="היי, הגעתי מהאתר של WE.RIDING ואשמח לתאם שיעור" data-en-msg="Hi, I came from the WE.RIDING website and would like to book a lesson"><img src="img/whatsapp.svg" alt=""><span data-en="Book on WhatsApp">לתיאום בוואטסאפ</span></a>
+        <a class="btn line big" href="#prices" data-en="See prices">למחירים</a>
+      </div>
     </div>
-  </form>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="partners wrap" aria-label="שותפים" data-en-label="Partners">
+  <p data-en="On the mountain with">על ההר ביחד עם</p>
+  <a href="https://en.skischoolmayrhofen.com/information/partners/weriding/" target="_blank" rel="noopener"><img src="https://en.skischoolmayrhofen.com/wp-content/uploads/yootheme/cache/6d/Logo-Snowsports-Mayrhofen-zonder-skischule-6d144fc9.png" alt="Snowsports Mayrhofen" width="324" height="60"></a>
+  <img class="burton" src="https://static.wixstatic.com/media/705bac_32062400ebdf4892af5de6cbc19b7067~mv2_d_10407_1679_s_2.png/v1/fit/w_600,h_100,q_90/burton.png" alt="Burton" width="600" height="96">
+  <a href="https://www.greenroom.at/en/online-buchen" target="_blank" rel="noopener"><img class="green" src="https://www.greenroom.at/wp-content/uploads/2023/10/cropped-cropped-header_logo_neu.png" alt="Greenroom Mayrhofen" width="1400" height="472"></a>
 </section>
 
 <main>
-<section class="lessons wrap" id="lessons">
-  <h2 data-en="Choose what suits you">תבחרו מה מתאים לכם</h2>
-  <div class="slope">
-    <article>
-      <div class="pic p1"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_6fa480c436fb4642b15c3b7259e457ec~mv2_d_6016_4016_s_4_2.jpg/v1/fill/w_1800,h_1202,al_c,q_85,enc_avif,quality_auto/a.jpg" alt="גולש סנובורד על מסלול כבוש ומאחוריו גולש נוסף" data-en-alt="A snowboarder on a groomed run with another rider behind"></div>
-      <h3 data-en="Beginners and advanced">מתחילים ומתקדמים</h3>
-      <p data-en="First days on the snow, or taking your riding to the next level. If it is your first time, we take you hand in hand.">לחצות ביחד את הימים הראשונים על השלג, או לפתח את המטרות האישיות שלכם. פעם ראשונה? ניקח אתכם יד ביד.</p>
-      <button class="pick" type="button" data-level="0" data-en="Plan a first lesson">לתכנן שיעור ראשון</button>
-    </article>
-    <article>
-      <div class="pic p2"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_51040c99981c48ea9d7f8f39e5c5719b~mv2_d_2347_2076_s_2.jpg/v1/fill/w_1500,h_1327,al_c,q_85,enc_avif,quality_auto/b.jpg" alt="גולש סנובורד באוויר מעל קפיצה בסנופארק" data-en-alt="A snowboarder in the air over a snowpark jump"></div>
-      <h3 data-en="Freestyle">פריסטייל</h3>
-      <p data-en="Jibbing, jumps, backside and more. The full lexicon for advanced riders, and we will get it out of you.">ג'יבינג, קפיצות, בקסייד ושאר ירקות. הלקסיקון המלא לגולש המתקדם, אנחנו נוציא אותו מכם.</p>
-      <button class="pick" type="button" data-level="3" data-en="Plan a park session">לתכנן שיעור בפארק</button>
-    </article>
-    <article>
-      <div class="pic p3"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_fabc73c6f31e4a238844781bf1216295~mv2_d_4839_3230_s_4_2.jpg/v1/fill/w_1800,h_1202,al_c,q_85,enc_avif,quality_auto/c.jpg" alt="גולש סקי בפאודר עמוק בין עצים מושלגים" data-en-alt="A skier in deep powder between snowy trees"></div>
-      <h3 data-en="Adventurers">הרפתקנים</h3>
-      <p data-en="For experienced riders who want the whole mountain. Your guide knows every corner, where not to go, and where the good snow is hiding.">לגולשים מנוסים שרוצים את כל ההר. מדריך שמכיר כל פינה, יודע לאן אסור להיכנס ואיפה השלל נמצא.</p>
-      <button class="pick" type="button" data-level="4" data-en="Plan an off-piste day">לתכנן יום אוף־פיסט</button>
-    </article>
+<section class="lessons" id="lessons">
+  <div class="wrap">
+    <h2 data-en="Which lesson fits you?">איזה שיעור מתאים לכם?</h2>
+    <div class="cards">
+      <article>
+        <div class="pic"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_6fa480c436fb4642b15c3b7259e457ec~mv2_d_6016_4016_s_4_2.jpg/v1/crop/x_1000,y_700,w_3000,h_3000/fill/w_900,h_900,al_c,q_85,enc_avif,quality_auto/a.jpg" alt="גולשת סנובורד על מסלול כבוש" data-en-alt="A snowboarder on a groomed run"><b class="tag"><i class="dot blue"></i><span data-en="First day and up">מהיום הראשון</span></b></div>
+        <h3 data-en="Beginners and advanced">מתחילים ומתקדמים</h3>
+        <p data-en="We take you hand in hand through the first days on the snow, or help you move up a level.">ניקח אתכם יד ביד בימים הראשונים על השלג, או נעזור לכם לעלות רמה.</p>
+        <a class="ask" data-he-msg="היי, אשמח לפרטים על שיעור למתחילים או מתקדמים" data-en-msg="Hi, I would like details about a beginner or advanced lesson"><img src="img/whatsapp.svg" alt="WhatsApp"><span data-en="Ask about a lesson">לשאול על שיעור</span></a>
+      </article>
+      <article>
+        <div class="pic"><img loading="lazy" src="https://en.skischoolmayrhofen.com/wp-content/uploads/2026/08/weriding-1.png" alt="גולש סנובורד באוויר מעל הסנופארק" data-en-alt="A snowboarder in the air above the snowpark"><b class="tag"><i class="dot red"></i><span data-en="Advanced">מתקדמים</span></b></div>
+        <h3 data-en="Freestyle">פריסטייל</h3>
+        <p data-en="Jibbing, jumps, backside and more. The full lexicon, and we will get it out of you.">ג'יבינג, קפיצות, בקסייד ושאר ירקות. הלקסיקון המלא, ואנחנו נוציא אותו מכם.</p>
+        <a class="ask" data-he-msg="היי, אשמח לפרטים על שיעור פריסטייל" data-en-msg="Hi, I would like details about a freestyle lesson"><img src="img/whatsapp.svg" alt="WhatsApp"><span data-en="Ask about the park">לשאול על הפארק</span></a>
+      </article>
+      <article>
+        <div class="pic"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_fabc73c6f31e4a238844781bf1216295~mv2_d_4839_3230_s_4_2.jpg/v1/crop/x_1600,y_200,w_3000,h_3000/fill/w_900,h_900,al_c,q_85,enc_avif,quality_auto/c.jpg" alt="גולש סקי בפאודר בין עצים מושלגים" data-en-alt="A skier in powder between snowy trees"><b class="tag"><i class="dot black"></i><span data-en="Experienced">מנוסים</span></b></div>
+        <h3 data-en="Off-piste">הרפתקנים</h3>
+        <p data-en="Powder and secret spots, with a guide who knows every corner and where not to go.">פאודר ומקומות סודיים, עם מדריך שמכיר כל פינה ויודע לאן אסור להיכנס.</p>
+        <a class="ask" data-he-msg="היי, אשמח לפרטים על יום אוף־פיסט" data-en-msg="Hi, I would like details about an off-piste day"><img src="img/whatsapp.svg" alt="WhatsApp"><span data-en="Ask about off-piste">לשאול על אוף־פיסט</span></a>
+      </article>
+      <article>
+        <div class="pic"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_9b856b4177f94469861b7a2f2424e6c2~mv2_d_6016_4016_s_4_2.jpg/v1/crop/x_2200,y_900,w_3000,h_3000/fill/w_900,h_900,al_c,q_85,enc_avif,quality_auto/d.jpg" alt="קבוצת חברים על סנובורד במדרון" data-en-alt="A group of friends on snowboards on the slope"><b class="tag"><i class="dot blue"></i><i class="dot red"></i><span data-en="Couples and groups">זוגות וקבוצות</span></b></div>
+        <h3 data-en="Guided valley tour">סיור בעמק</h3>
+        <p data-en="One skis, the other snowboards? A guided day across the valley's ski areas, together.">אחד על סקי ואחת על סנובורד? יום מודרך ביחד, בין האתרים השונים של העמק.</p>
+        <a class="ask" data-he-msg="היי, אשמח לפרטים על סיור מודרך בעמק" data-en-msg="Hi, I would like details about a guided valley tour"><img src="img/whatsapp.svg" alt="WhatsApp"><span data-en="Ask about a tour">לשאול על סיור</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="austria" id="austria">
+  <div class="wrap">
+    <div class="pola">
+      <figure class="f1"><img loading="lazy" src="https://images.unsplash.com/photo-1679842995085-f7db087116d7?w=900&q=75&auto=format&fit=crop&ar=4:3" alt="גונדולה של אזור הסקי בצילרטל" data-en-alt="A gondola in the Zillertal ski area"><figcaption lang="de">Zillertal</figcaption></figure>
+      <figure class="f2"><img loading="lazy" src="https://images.unsplash.com/photo-1628412277659-b4bb70d40b7c?w=800&q=75&auto=format&fit=crop&ar=1:1" alt="מחבת של קייזרשמארן עם אבקת סוכר" data-en-alt="A pan of Kaiserschmarrn with powdered sugar"><figcaption lang="de">Kaiserschmarrn</figcaption></figure>
+      <figure class="f3"><img loading="lazy" src="https://images.unsplash.com/photo-1648649355452-f60b5e080921?w=800&q=75&auto=format&fit=crop&ar=1:1" alt="בקתת עץ מושלגת באלפים" data-en-alt="A snowy wooden hut in the Alps"><figcaption lang="de">Die Hütte</figcaption></figure>
+    </div>
+    <div class="say">
+      <h2 data-en="Come for the snow. Stay for the Kaiserschmarrn.">באים בשביל השלג. נשארים בשביל הקייזרשמארן.</h2>
+      <p data-en="Wooden huts, a village under white peaks, and a pan of torn pancake with powdered sugar at the top of the lift. After wandering between countries and winters, Austria found us, and Mayrhofen became home.">בקתות עץ, עיירה מתחת לפסגות לבנות, ומחבת של פנקייק קרוע עם אבקת סוכר בסוף הרכבל. אחרי נדודים בין מדינות וחורפים אוסטריה מצאה אותנו, ומאיירהופן הפכה לבית.</p>
+      <dl class="facts">
+        <div><dt>600</dt><dd data-en="km of slopes in the valley">ק״מ מסלולים בעמק</dd></div>
+        <div><dt>8</dt><dd data-en="ski areas">אתרי סקי</dd></div>
+        <div><dt>0</dt><dd data-en="kangaroos (that is Australia)">קנגורו (זה באוסטרליה)</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="cloth" aria-labelledby="menu-h">
+  <div class="menu">
+    <p class="gruss" lang="de">Speisekarte</p>
+    <h2 id="menu-h" data-en="Austrian for the hut">אוסטרית לבקתה, בקטנה</h2>
+    <ul>
+      <li><b lang="de">Servus</b><em>סֶרווּס</em><span data-en="Hi. Also bye.">היי. וגם ביי.</span></li>
+      <li><b lang="de">Griaß di</b><em>גְריאַס דִי</em><span data-en="Hello, the Tyrolean way">שלום, בטירולית</span></li>
+      <li><b lang="de">Hütte</b><em>הִיטֶה</em><span data-en="A hut with food and a view">בקתה עם אוכל ונוף</span></li>
+      <li><b lang="de">Pulverschnee</b><em>פּוּלפֶר־שנֵיי</em><span data-en="Powder. Why we get up early.">פאודר. הסיבה שקמים מוקדם.</span></li>
+      <li><b lang="de">Kaiserschmarrn</b><em>קייזרשמַארן</em><span data-en="Torn pancake, powdered sugar">פנקייק קרוע ואבקת סוכר</span></li>
+      <li><b lang="de">Jagatee</b><em>יָאגַאטֵיי</em><span data-en="Tea with rum. After the lesson.">תה עם רום. אחרי השיעור.</span></li>
+      <li><b lang="de">Noch einmal!</b><em>נוֹך איינמַל</em><span data-en="Again!">עוד פעם!</span></li>
+      <li><b lang="de">Prost!</b><em>פּרוֹסט</em><span data-en="Cheers!">לחיים!</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="mountain" id="mountain">
+  <img loading="lazy" src="https://static.wixstatic.com/media/705bac_b1db6e0a66ea481f921c8af5e936a7f3~mv2_d_5930_3959_s_4_2.jpg/v1/fill/w_2400,h_1602,al_c,q_85,enc_avif,quality_auto/valley.jpg" alt="גגות מאיירהופן מתחת להרי הצילרטל" data-en-alt="The rooftops of Mayrhofen beneath the Zillertal mountains">
+  <div class="wrap">
+    <div>
+      <h2 data-en="Where to today?">לאן היום?</h2>
+      <p data-en="The same yellow signs you will see all over the Alps. Tell us your level and we will pick the direction.">אותם שלטים צהובים שתראו בכל האלפים. תגידו לנו מה הרמה, ואנחנו נבחר כיוון.</p>
+    </div>
+    <ul class="post">
+      <li><i class="dot blue"></i><strong data-en="Beginners' area">רחבת מתחילים</strong><span data-en="Right outside the gondola">ביציאה מהגונדולה</span></li>
+      <li><i class="dot blue"></i><strong data-en="Run 14">מסלול 14</strong><span data-en="Our favourite blue">הכחול החביב עלינו</span></li>
+      <li><i class="dot red"></i><strong data-en="Snowpark">סנופארק</strong><span data-en="Jumps and boxes">קפיצות ובוקסים</span></li>
+      <li><i class="dot black"></i><strong>Harakiri</strong><span data-en="Infamous for a reason">הידוע לשמצה</span></li>
+      <li><i class="dot off"></i><strong data-en="Off-piste">אוף־פיסט</strong><span data-en="With a guide who knows">עם מדריך שמכיר</span></li>
+    </ul>
   </div>
 </section>
 
 <section class="prices" id="prices">
   <div class="wrap">
-    <h2 data-en="Private lessons, winter 2026/27">שיעורים פרטיים, חורף 2026/27</h2>
-    <ul class="rows">
-      <li>
-        <strong data-en="Two hours">שעתיים</strong>
-        <span class="eur">€198</span>
-        <span data-en="€30 for each extra person">€30 לכל אדם נוסף</span>
-        <span class="slots"><bdi dir="ltr">09:00-11:00</bdi><bdi dir="ltr">11:15-13:15</bdi><bdi dir="ltr">13:30-15:30</bdi></span>
-      </li>
-      <li>
-        <strong data-en="Three hours">שלוש שעות</strong>
-        <span class="eur">€285</span>
-        <span data-en="€40 for each extra person">€40 לכל אדם נוסף</span>
-        <span class="slots"><bdi dir="ltr">09:00-12:00</bdi><bdi dir="ltr">11:15-14:15</bdi><bdi dir="ltr">12:00-15:00</bdi></span>
-      </li>
-      <li>
-        <strong data-en="Afternoon deal">הנחת צהריים</strong>
-        <span class="eur">€173</span>
-        <span data-en="Two hours for one, €25 off">שעתיים לאדם אחד, €25 הנחה</span>
-        <span class="slots"><bdi dir="ltr">13:30-15:30</bdi></span>
-      </li>
-    </ul>
-    <p class="rental"><span data-en="Need gear? 15% off online rental at Greenroom, the local shop in Mayrhofen, with code">צריכים ציוד? 15% הנחה על השכרה אונליין ב־Greenroom, החנות המקומית במאיירהופן, עם הקוד</span> <b dir="ltr">WR15</b>. <a href="https://www.greenroom.at/en/online-buchen" target="_blank" rel="noopener" data-en="Book equipment">להזמנת ציוד</a></p>
+    <h2 data-en="Private lesson prices, winter 2026/27">מחירי שיעור פרטי, חורף 2026/27</h2>
+    <form id="calc">
+      <fieldset class="plans">
+        <legend class="vh" data-en="Lesson length">אורך השיעור</legend>
+        <label><input type="radio" name="plan" value="two" checked><span class="plan"><strong data-en="Two hours">שעתיים</strong><b>€198</b><span data-en="+€30 per extra person">€30 לכל אדם נוסף</span><small><bdi dir="ltr">09:00-11:00</bdi><bdi dir="ltr">11:15-13:15</bdi><bdi dir="ltr">13:30-15:30</bdi></small></span></label>
+        <label><input type="radio" name="plan" value="three"><span class="plan"><strong data-en="Three hours">שלוש שעות</strong><b>€285</b><span data-en="+€40 per extra person">€40 לכל אדם נוסף</span><small><bdi dir="ltr">09:00-12:00</bdi><bdi dir="ltr">11:15-14:15</bdi><bdi dir="ltr">12:00-15:00</bdi></small></span></label>
+        <label><input type="radio" name="plan" value="noon"><span class="plan"><em class="deal" data-en="€25 off">€25 הנחה</em><strong data-en="Afternoon deal">הנחת צהריים</strong><b>€173</b><span data-en="Two hours for one person">שעתיים לאדם אחד</span><small><bdi dir="ltr">13:30-15:30</bdi></small></span></label>
+      </fieldset>
+      <div class="sum">
+        <fieldset class="seg"><legend data-en="What do you ride?">על מה גולשים?</legend>
+          <label><input type="radio" name="sport" value="0" checked><span data-en="Snowboard">סנובורד</span></label>
+          <label><input type="radio" name="sport" value="1"><span data-en="Ski">סקי</span></label>
+        </fieldset>
+        <div class="step"><span id="lp" data-en="People">משתתפים</span><button type="button" data-f="people" data-d="-1" aria-label="פחות משתתפים" data-en-label="Fewer people">−</button><output id="people" aria-labelledby="lp">2</output><button type="button" data-f="people" data-d="1" aria-label="עוד משתתפים" data-en-label="More people">+</button></div>
+        <div class="step"><span id="ld" data-en="Days">ימים</span><button type="button" data-f="days" data-d="-1" aria-label="פחות ימים" data-en-label="Fewer days">−</button><output id="days" aria-labelledby="ld">1</output><button type="button" data-f="days" data-d="1" aria-label="עוד ימים" data-en-label="More days">+</button></div>
+        <p class="total"><span data-en="Estimated total">סה״כ משוער</span><output id="total">€228</output></p>
+        <button class="btn wa big" type="submit"><img src="img/whatsapp.svg" alt=""><span data-en="Send on WhatsApp">לשלוח בוואטסאפ</span></button>
+      </div>
+      <p class="fine" data-en="Price estimate. The final price is set when booking, subject to instructor availability.">הערכת מחיר. המחיר הסופי נקבע בתיאום, בכפוף לזמינות מדריך.</p>
+    </form>
+    <a class="gear" href="https://www.greenroom.at/en/online-buchen" target="_blank" rel="noopener">
+      <img loading="lazy" src="https://www.greenroom.at/wp-content/uploads/2023/10/cropped-cropped-header_logo_neu.png" alt="Greenroom Mayrhofen">
+      <span data-en="15% off online equipment rental with the code">15% הנחה על השכרת ציוד אונליין עם הקוד</span>
+      <b dir="ltr">WR15</b>
+    </a>
   </div>
 </section>
 
-<section class="mountain" id="mountain">
-  <div class="valley">
-    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_b1db6e0a66ea481f921c8af5e936a7f3~mv2_d_5930_3959_s_4_2.jpg/v1/fill/w_2400,h_1602,al_c,q_85,enc_avif,quality_auto/valley.jpg" alt="גגות מאיירהופן מתחת להרי הצילרטל" data-en-alt="The rooftops of Mayrhofen beneath the Zillertal mountains">
-    <div class="wrap">
-      <h2 data-en="Mayrhofen is home">מאיירהופן היא הבית</h2>
-      <p data-en="After wandering between countries and winters, Austria found us. 8 ski areas, 600 km of slopes and plenty of Kaiserschmarrn, the local dessert.">אחרי נדודים בין מדינות וחורפים, אוסטריה מצאה אותנו. 8 אתרים, 600 ק״מ מסלולים והרבה קייזרשמארן, הקינוח המקומי.</p>
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="duo">
+      <img loading="lazy" src="https://en.skischoolmayrhofen.com/wp-content/uploads/2026/08/weriding-3.png" alt="שני מדריכים בז'קטים של WE.RIDING מסתכלים על המסלול" data-en-alt="Two instructors in WE.RIDING jackets looking over the slope">
+      <figure><img loading="lazy" src="https://static.wixstatic.com/media/705bac_deccfcf495a34d44b40c506d428062f5~mv2.jpg/v1/fill/w_800,h_800,al_c,q_85,enc_avif,quality_auto/team.jpg" alt="גולשים מחייכים על הרכבל" data-en-alt="Riders smiling on the chairlift"><figcaption lang="de">Griaß di!</figcaption></figure>
     </div>
-  </div>
-  <ul class="pistes wrap">
-    <li><i class="sign blue" aria-hidden="true">14</i><div><h3 data-en="First turns">פניות ראשונות</h3><p data-en="A large, well-equipped beginners' area right outside the gondola, then easy blue runs. Our favourite is run 14.">רחבת מתחילים מאובזרת ביציאה מהגונדולה, ואחריה מסלולים כחולים. החביב עלינו הוא מסלול 14.</p></div></li>
-    <li><i class="sign red" aria-hidden="true"></i><div><h3 data-en="Wide reds and a park">אדומים וסנופארק</h3><p data-en="A big choice of wide red runs for experienced riders, and a snowpark for the jumps.">מבחר גדול של מסלולים אדומים ורחבים לגולשים מנוסים, וסנופארק בשביל הקפיצות.</p></div></li>
-    <li><i class="sign black" aria-hidden="true"></i><div><h3 data-en="The Harakiri">החריקירי</h3><p data-en="The infamous one. Ask us whether you are ready for it.">הידוע לשמצה. תשאלו אותנו אם אתם כבר מוכנים אליו.</p></div></li>
-    <li><i class="sign off" aria-hidden="true"></i><div><h3 data-en="Off-piste">אוף־פיסט</h3><p data-en="Great open terrain, and a whole valley included in the same ski pass.">מרחבים מעולים מחוץ למסלול, ועמק שלם שכלול באותו סקיפס.</p></div></li>
-  </ul>
-</section>
-
-<section class="about wrap" id="about">
-  <img loading="lazy" src="https://static.wixstatic.com/media/705bac_deccfcf495a34d44b40c506d428062f5~mv2.jpg/v1/fill/w_1400,h_1050,al_c,q_85,enc_avif,quality_auto/team.jpg" alt="גולשים מחייכים על הרכבל" data-en-alt="Riders smiling on the chairlift">
-  <div>
-    <h2 data-en="Success is seeing you happy on the snow">הצלחה מבחינתנו היא לראות אתכם מאושרים על השלג</h2>
-    <p data-en="We are friends, warm people with snow running through our veins. We founded the snowboard and ski academy to turn our passion into something we can share with others.">אנחנו חברות וחברים, אנשים חמים ששלג זורם להם בעורקים. הקמנו את האקדמיה לסנובורד וסקי כדי להפוך את התשוקה והכישרונות שלנו לעשייה שאפשר לחלוק עם אחרים.</p>
-    <p data-en="Come and share the feeling that brings us back to the mountains, winter after winter.">בואו לקחת חלק בתחושות שמחזירות אותנו להרים חורף אחרי חורף אחרי חורף.</p>
+    <div>
+      <h2 data-en="Friends with snow in our veins">חברים ששלג זורם להם בעורקים</h2>
+      <p data-en="We founded the snowboard and ski academy to turn our passion and talent into something we can share with others.">הקמנו את האקדמיה לסנובורד וסקי כדי להפוך את התשוקה והכישרונות שלנו לעשייה שאפשר לחלוק עם אחרים.</p>
+      <p data-en="For us, success is seeing you happy on the snow. Come and share the feeling that brings us back to the mountains, winter after winter after winter.">הצלחה מבחינתנו היא לראות אתכם מאושרים על השלג. בואו לקחת חלק בתחושות שמחזירות אותנו להרים חורף אחרי חורף אחרי חורף.</p>
+      <ol class="how">
+        <li><b data-en="Write to us">כותבים לנו</b><span data-en="Level, dates and how many you are">רמה, תאריכים וכמה אתם</span></li>
+        <li><b data-en="Set a day and time">סוגרים יום ושעה</b><span data-en="Morning lessons go first, so book ahead">שיעורי בוקר כדאי להזמין מראש</span></li>
+        <li><b data-en="Ride">גולשים</b><span data-en="And then a hut">ואחר כך בקתה</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
 <section class="film" aria-label="גלריה" data-en-label="Gallery">
+  <div class="wrap filmhead">
+    <h2 data-en="Frozen moments">רגעים קפואים</h2>
+    <a class="btn insta" href="https://www.instagram.com/we.riding/" target="_blank" rel="noopener"><img src="img/instagram.svg" alt="Instagram"><bdi dir="ltr">@we.riding</bdi></a>
+  </div>
   <div class="strip" tabindex="0">
     <img loading="lazy" src="https://static.wixstatic.com/media/705bac_7a8a194ef3d34a06afcb1f8c14fd72f7~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_avif,quality_auto/1.jpg" width="1200" height="800" alt="גולש סקי בענן של פאודר" data-en-alt="A skier in a cloud of powder">
     <img loading="lazy" src="https://static.wixstatic.com/media/705bac_38c048de3c0845459234ca7031863d17~mv2_d_2448_3264_s_4_2.jpg/v1/fill/w_750,h_1000,al_c,q_85,enc_avif,quality_auto/2.jpg" width="750" height="1000" alt="שני גולשים יושבים ביער מושלג" data-en-alt="Two riders sitting in a snowy forest">
-    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_128cc21d62c34af3893209c0e8df8317~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_avif,quality_auto/3.jpg" width="1200" height="800" alt="סיבוב סנובורד בשלג עמוק" data-en-alt="A snowboard turn in deep snow">
-    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_9b856b4177f94469861b7a2f2424e6c2~mv2_d_6016_4016_s_4_2.jpg/v1/fill/w_1200,h_801,al_c,q_85,enc_avif,quality_auto/4.jpg" width="1200" height="801" alt="קבוצת גולשי סנובורד על המדרון" data-en-alt="A group of snowboarders on the slope">
+    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_51040c99981c48ea9d7f8f39e5c5719b~mv2_d_2347_2076_s_2.jpg/v1/fill/w_1130,h_1000,al_c,q_85,enc_avif,quality_auto/3.jpg" width="1130" height="1000" alt="קפיצה בסנופארק" data-en-alt="A jump in the snowpark">
+    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_128cc21d62c34af3893209c0e8df8317~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_avif,quality_auto/4.jpg" width="1200" height="800" alt="סיבוב סנובורד בשלג עמוק" data-en-alt="A snowboard turn in deep snow">
     <img loading="lazy" src="https://static.wixstatic.com/media/705bac_1f9901f7738c45609ebe6e0498a1882a~mv2_d_3601_2401_s_4_2.jpg/v1/fill/w_1200,h_800,al_c,q_85,enc_avif,quality_auto/5.jpg" width="1200" height="800" alt="גולש יורד מקצה הרכס" data-en-alt="A rider dropping off the ridge">
-    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_dde890d7f4c84d8b8e6bc685e6f85e49~mv2_d_5540_3698_s_4_2.jpg/v1/fill/w_1200,h_801,al_c,q_85,enc_avif,quality_auto/6.jpg" width="1200" height="801" alt="גולש סנובורד מרים ידיים בסיבוב" data-en-alt="A snowboarder with arms up in a turn">
+    <img loading="lazy" src="https://static.wixstatic.com/media/705bac_dde890d7f4c84d8b8e6bc685e6f85e49~mv2_d_5540_3698_s_4_2.jpg/v1/fill/w_1200,h_801,al_c,q_85,enc_avif,quality_auto/6.jpg" width="1200" height="801" alt="גולשת סנובורד מרימה ידיים בסיבוב" data-en-alt="A snowboarder with arms up in a turn">
   </div>
-  <p class="credit wrap"><span data-en="Photos by our talented friends">את התמונות צילמו חברינו המוכשרים</span> <a href="https://www.instagram.com/danielbearphotography/" target="_blank" rel="noopener" data-en="Daniel Bar">דניאל בר</a>, <a href="https://www.instagram.com/tantan_isr/" target="_blank" rel="noopener" data-en="Yonatan Israel">יונתן ישראל</a>, <a href="https://www.instagram.com/azgili/" target="_blank" rel="noopener" data-en="Gili Azgad">גילי אזגד</a></p>
 </section>
 
 <section class="faq wrap" id="faq">
   <h2 data-en="Common questions">שאלות נפוצות</h2>
   <div>
-    <details open><summary data-en="How far ahead should I book?">כמה זמן מראש צריך להזמין שיעור?</summary><p data-en="For morning lessons and full days, book ahead. Otherwise you can always arrange something on the spot if an instructor is free.">לשיעורי בוקר ולימים מלאים מומלץ להזמין מראש. חוץ מזה תמיד אפשר לקבוע במקום, על בסיס מדריך פנוי.</p></details>
+    <details open><summary data-en="Is Mayrhofen good for beginners?">מאיירהופן מתאימה למתחילים?</summary><p data-en="Yes. A large, well-equipped beginners' area waits right outside the gondola, with plenty of easy blue runs after it. Experienced riders get wide reds, a snowpark, the Harakiri and great off-piste.">כן. ביציאה מהגונדולה מחכה רחבת מתחילים גדולה ומאובזרת, ואחריה לא מעט מסלולים כחולים. לגולשים מנוסים יש אדומים רחבים, סנופארק, את ההאראקירי ואוף־פיסט מעולה.</p></details>
+    <details><summary data-en="How far ahead should I book?">כמה זמן מראש צריך להזמין שיעור?</summary><p data-en="For morning lessons and full days, book ahead. Otherwise you can always arrange something on the spot if an instructor is free.">לשיעורי בוקר ולימים מלאים מומלץ להזמין מראש. חוץ מזה תמיד אפשר לקבוע במקום, על בסיס מדריך פנוי.</p></details>
     <details><summary data-en="I snowboard and my friend skis. Can we share a lesson?">אני על סנובורד והחברה שלי על סקי. אפשר שיעור ביחד?</summary><p data-en="The best fit for a mixed pair or group is a guided tour around the valley. To keep a good pace, everyone should have similar experience, for example a skier in their fifth week and a snowboarder in their fourth.">לזוג או לקבוצה מעורבת מתאים סיור באתרים השונים בעמק. כדי לשמור על קצב טוב, חשוב שלכולם יהיה ניסיון דומה. לדוגמה: סקייר בשבוע חמישי וסנובורדר בשבוע רביעי.</p></details>
     <details><summary data-en="Are lessons only on the Penken?">השיעורים מתקיימים רק בפנקן?</summary><p data-en="No. Full days and guided tours can take place anywhere in the valley.">לא. ימי הדרכה מלאים וסיורים יכולים להתקיים בכל רחבי העמק.</p></details>
     <details><summary data-en="Do you offer holiday packages?">אתם מציעים חבילות חופשה?</summary><p data-en="No, we only teach. We are happy to share what we know, from getting here to renting equipment.">לא, אנחנו עוסקים אך ורק בהדרכה. נשמח להמליץ מניסיוננו, מההגעה ועד להשכרת הציוד.</p></details>
@@ -188,24 +235,33 @@
 </section>
 </main>
 
+<section class="last">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1489873679321-400ccc37c32e?w=2200&q=75&auto=format&fit=crop" alt="">
+  <div class="wrap">
+    <p class="servus" lang="de">Bis bald!</p>
+    <h2 data-en="See you on the snow">נתראה על השלג</h2>
+    <a class="btn wa big" data-he-msg="היי, הגעתי מהאתר של WE.RIDING ואשמח לתאם שיעור" data-en-msg="Hi, I came from the WE.RIDING website and would like to book a lesson"><img src="img/whatsapp.svg" alt="WhatsApp"><bdi dir="ltr">+43 660 1523171</bdi></a>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
-    <h2 data-en="See you on the snow">נתראה על השלג</h2>
-    <div class="reach">
-      <a class="btn" href="https://wa.me/436601523171" target="_blank" rel="noopener"><span data-en="WhatsApp">וואטסאפ</span> <bdi dir="ltr">+43 660 1523171</bdi></a>
-      <a href="mailto:weridingschool@gmail.com">weridingschool@gmail.com</a>
-      <a href="https://www.instagram.com/we.riding/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/we.riding.school/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.youtube.com/channel/UColgIdfS6_lkiZMw5pvagYg" target="_blank" rel="noopener">YouTube</a>
+    <div class="logos">
+      <img src="https://static.wixstatic.com/media/705bac_2b6e5633ec724688b27c10433d04acac~mv2.png/v1/fit/w_320,h_320,q_90/logo.png" alt="WE.RIDING" class="lw">
+      <img loading="lazy" src="https://en.skischoolmayrhofen.com/wp-content/uploads/yootheme/cache/6d/Logo-Snowsports-Mayrhofen-zonder-skischule-6d144fc9.png" alt="Snowsports Mayrhofen" class="ls">
+      <img loading="lazy" src="https://static.wixstatic.com/media/705bac_32062400ebdf4892af5de6cbc19b7067~mv2_d_10407_1679_s_2.png/v1/fit/w_600,h_100,q_90/burton.png" alt="Burton" class="lb">
     </div>
-    <div class="foot">
-      <a class="partner" href="https://en.skischoolmayrhofen.com/information/partners/weriding/" target="_blank" rel="noopener"><img loading="lazy" src="https://static.wixstatic.com/media/705bac_9b01848fa1154c5aa0ec127ee246aa33~mv2.jpg/v1/fit/w_440,h_224,q_90/partner.jpg" alt="Snowsports Mayrhofen"></a>
-      <img class="burton" loading="lazy" src="https://static.wixstatic.com/media/705bac_32062400ebdf4892af5de6cbc19b7067~mv2_d_10407_1679_s_2.png/v1/fit/w_400,h_80,q_90/burton.png" alt="Burton">
-      <p><span data-en="Redesign proposal. The official site is">הצעת עיצוב מחודש. האתר הרשמי:</span> <a href="https://www.weriding.com/" dir="ltr">weriding.com</a></p>
+    <div class="social dark">
+      <a href="https://www.instagram.com/we.riding/" target="_blank" rel="noopener"><img src="img/instagram.svg" alt=""><span>Instagram</span></a>
+      <a href="https://www.facebook.com/we.riding.school/" target="_blank" rel="noopener"><img src="img/facebook.svg" alt=""><span>Facebook</span></a>
+      <a href="https://www.youtube.com/channel/UColgIdfS6_lkiZMw5pvagYg" target="_blank" rel="noopener"><img src="img/youtube.svg" alt=""><span>YouTube</span></a>
+      <a href="mailto:weridingschool@gmail.com"><img src="img/gmail.svg" alt=""><span>weridingschool@gmail.com</span></a>
     </div>
+    <p class="credit"><span data-en="Photos:">צילום:</span> <a href="https://www.instagram.com/danielbearphotography/" target="_blank" rel="noopener" data-en="Daniel Bar">דניאל בר</a>, <a href="https://www.instagram.com/tantan_isr/" target="_blank" rel="noopener" data-en="Yonatan Israel">יונתן ישראל</a>, <a href="https://www.instagram.com/azgili/" target="_blank" rel="noopener" data-en="Gili Azgad">גילי אזגד</a>, Unsplash. <span data-en="Redesign proposal. The official site is">הצעת עיצוב מחודש. האתר הרשמי:</span> <a href="https://www.weriding.com/" dir="ltr">weriding.com</a></p>
   </div>
 </footer>
-<a class="btn float" id="float" href="#build" data-en="Plan a lesson">לתכנן שיעור</a>
-<script src="app.js?v=2"></script>
+
+<a class="float wa" aria-label="WhatsApp" data-he-msg="היי, הגעתי מהאתר של WE.RIDING ואשמח לתאם שיעור" data-en-msg="Hi, I came from the WE.RIDING website and would like to book a lesson"><img src="img/whatsapp.svg" alt="WhatsApp"></a>
+<script src="app.js?v=3"></script>
 </body>
 </html>
